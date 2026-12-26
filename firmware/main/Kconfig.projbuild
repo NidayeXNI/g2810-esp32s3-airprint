@@ -1,0 +1,19 @@
+menu "G2810 IPP bridge"
+
+config PRINT_WIFI_SSID
+    string "Wi-Fi SSID (2.4GHz)"
+    default "your-ssid"
+
+config PRINT_WIFI_PASS
+    string "Wi-Fi password"
+    default "your-password"
+
+config PRINT_HOSTNAME
+    string "mDNS hostname"
+    default "g2810print"
+
+config PRINT_ADMIN_PASS
+    string "Admin password (web/OTA)"
+    default "change-me-12345"
+
+endmenu

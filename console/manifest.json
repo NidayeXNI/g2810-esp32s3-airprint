@@ -1,0 +1,12 @@
+{
+  "name": "Canon G2810 无线打印控制台",
+  "short_name": "G2810打印",
+  "description": "ESP32-S3 打印桥手机控制端：Wi-Fi 配网、图片与文档打印",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f5fa",
+  "theme_color": "#0b5cab",
+  "lang": "zh-CN",
+  "icons": []
+}
