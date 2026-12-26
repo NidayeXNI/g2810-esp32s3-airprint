@@ -10,6 +10,18 @@
 
 ---
 
+## 效果预览
+
+**手机 / 电脑控制台**（`http://<设备IP>/console`，v6）
+
+<p align="center"><img src="docs/images/console.png" width="340" alt="G2810 手机控制台"></p>
+
+**A4 打印效果**（测试 PPT · 横向 + 完整打印；按 v6 版式算法生成的落位示意，内容自动居中、不裁边）
+
+<p align="center"><img src="docs/images/print-preview.png" width="820" alt="A4 打印效果示意"></p>
+
+---
+
 ## 功能一览
 
 | 能力 | 说明 |
@@ -77,7 +89,9 @@
 │  ├─ build_console.py       重新打包 console/ → firmware/main/console.html
 │  └─ serial_monitor.py      可选的串口日志监控脚本（需 pyserial）
 ├─ docs/
-│  └─ DESIGN.md              协议逆向、BJRaster3 格式、标定数据与全部踩坑记录
+│  ├─ DESIGN.md              协议逆向、BJRaster3 格式、标定数据与全部踩坑记录
+│  ├─ RELEASE_v6.0.md        v6.0 发布说明（可直接粘贴到 GitHub Release）
+│  └─ images/                README 效果预览图（控制台截图 / 打印版式示意）
 ├─ LICENSE                   MIT
 └─ README.md
 ```
